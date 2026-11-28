@@ -18,7 +18,7 @@ return [
     ],
 
     'initial_password_length' => (int) env('EMPLOYEE_INITIAL_PASSWORD_LENGTH', 12),
-
+    'seed_password' => env('EMPLOYEE_SEED_PASSWORD'),
     /*
     | Permission names. These are the only permissions the application checks.
     */
