@@ -24,6 +24,7 @@ class DatabaseSeeder extends Seeder
             LocationSeeder::class,
             RolesAndPermissionsSeeder::class,
             HrUserSeeder::class,
+            EmployeeSeeder::class,
         ]);
     }
 }
