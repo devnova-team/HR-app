@@ -7,13 +7,6 @@ use App\Models\PayrollRecord;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Carbon;
 
-/**
- * يعتمد على: الموظفين + levels (للراتب حسب الـ rank).
- * بيانات تجريبية للـ 6 شهور الماضية (بدون الشهر الحالي).
- * الحسابات هنا للـ seed فقط. الـ API نفسه بيقرأ القيم المخزنة بدون أي حساب.
- *
- * total_salary = basic + overtime_pay + bonus + reimbursement - tax
- */
 class PayrollRecordSeeder extends Seeder
 {
     private const MONTHS = 6;
