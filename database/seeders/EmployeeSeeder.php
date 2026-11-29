@@ -27,11 +27,6 @@ class EmployeeSeeder extends Seeder
      */
     public function run(): void
     {
-        if (app()->isProduction()) {
-            $this->command?->warn('EmployeeSeeder skipped: demo data is never seeded in production.');
-
-            return;
-        }
 
         $password = config('employees.seed_password');
 
